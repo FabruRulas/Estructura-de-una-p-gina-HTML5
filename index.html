@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura Flexbox Semántica y Educativa</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Roboto",sans-serif;
+    }
+    body{
+        display: flex;
+        flex-direction: column;
+        background-color: #fafafa;
+        min-height: 100vh;
+        padding: 16px;
+        gap: 12px;
+    }
+    .caja-estilo {
+        border-radius: 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 500;
+        padding: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    header{
+        min-height: 90vh;
+        background-color: #2196f3;
+        color: #ffffff;
+        font-size: 5rem;
+    }
+    nav{
+        height: 54px;
+        background-color: #3f51b5;
+        color:#ffffff;
+    }
+    .fila{
+        display: flex;
+        gap:12px;
+    }
+    .item-50{
+        flex: 1;
+        background-color: #ffc107;
+        height: 120px;
+    }
+    .principal{
+        display: flex;
+        gap: 12px;
+        flex: 1;
+    }
+    section{
+        flex: 3;
+        flex-direction: column;
+        justify-content: flex-start;
+        background-color: #ffffff;
+        color: #6200ee;
+        padding: 24px;
+        border: 1px solid #e0e0e0;
+        gap: 20px;
+    }
+    .articulos-grupo{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+    }
+    article{
+        height: 200px;
+        background-color: #f3e5f5;
+        color: #4a148c;
+        border: 1px dashed #7b1fa2;
+    }
+    aside{
+        flex: 1;
+        min-height: 450px;
+        background-color: #ffffff;       
+    }
+    footer{
+        background-color: #263238;
+        color: #ffffff;
+        display: flex;
+        gap: 12px;
+        padding: 16px;
+        flex-wrap: wrap;
+    }
+    .info-foorter{
+        flex: 1;
+        min-width: 180px;
+        background-color: rgb(255, 255, 255, 0.05);
+        font-size: 0.85rem;
+        gap: 6px;
+    }
+    .info-foorter code{
+        color: #00e5ff;
+        font-weight: bold;
+    }
+    @media (max-width: 768px){
+        .fila, .principal, footer {flex-direction: column;}
+        section {min-height: 250px;}
+        aside {min-height: 150px;}
+    }
+</style>
+</head>
+<body>
+    <header class="caja-estilo">HERO</header>
+    <nav class="caja-estilo">NAV</nav>
+    <div>
+        <div class="caja-estilo item-50">CAJA 50%</div>
+        <div class="caja-estilo item-50">CAJA 50%</div>
+    </div>
+    <div class="principal">
+        <section class="caja-estilo">
+            <span>SECTION</span>
+            <div class="articulos-grupo">
+                <article class="caja-estilo">ARTICLE 1</Article>
+                <article class="caja-estilo">ARTICLE 2</Article>
+            </div>
+        </section>  
+        <aside class="caja-estilo">
+            <span>ASIDE</span>
+        </aside>
+    </div>    
+    <footer class="caja-estilo">
+        <div class="caja-estilo info-foorter">
+            <p>ESTRUCTURA</p>
+            <code>display:flex;</code>
+        </div>
+        <div class="caja-estilo info-foorter">
+            <p>MULTILINEA</p>
+            <code>flex-wrap:wrap;</code>    
+        </div>
+        <div class="caja-estilo info-foorter">
+            <p>ESPACIADO</p>
+            <code>gap:12px;</code>
+        </div>
+        <div class="caja-estilo info-foorter">
+            <p>REPARTO</p>
+            <code>flex: 1;</code>
+        </div>
+    </footer>
+</body>
+</html>
